@@ -1,0 +1,125 @@
+:root {
+  --verde-oscuro: #556B2F;
+  --verde-vivo:   #8FA31E;
+  --verde-claro:  #C6D870;
+  --crema:        #EFF5D2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Lato", sans-serif;
+  height: 100vh;
+  display: flex;
+  background-color: var(--crema);
+  color: var(--verde-oscuro);
+}
+
+.container {
+  display: flex;
+  width: 100%;
+}
+
+.contactos {
+  flex: 0 0 25%;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--verde-claro);
+  background-color: var(--verde-oscuro);
+  color: var(--crema);
+  height: 100vh;
+}
+
+.estado-usuario {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid var(--verde-claro);
+}
+.estado-usuario img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+  border: 2px solid var(--verde-vivo);
+}
+
+.lista-contactos {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+.contacto {
+  display: flex;
+  align-items: center;
+  padding: 0.8rem;
+  border-bottom: 1px solid var(--verde-claro);
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.contacto:hover {
+  background-color: var(--verde-claro);
+  color: var(--verde-oscuro);
+}
+.contacto img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+  border: 2px solid var(--crema);
+}
+.contacto .info {
+  display: flex;
+  flex-direction: column;
+}
+
+.nuevo-chat {
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  border-top: 1px solid var(--verde-claro);
+}
+.nuevo-chat button {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  background: var(--verde-vivo);
+  color: var(--crema);
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+.nuevo-chat button:hover {
+  background: var(--verde-claro);
+  color: var(--verde-oscuro);
+}
+
+.principal {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contenido {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: var(--verde-oscuro);
+}
+.contenido img {
+  width: 100px;
+  margin-bottom: 1rem;
+}
+.contenido h1 {
+  margin: 0.5rem 0;
+  color: var(--verde-oscuro);
+}
+.contenido p {
+  margin: 0.25rem 0;
+  color: var(--verde-claro);
+}
